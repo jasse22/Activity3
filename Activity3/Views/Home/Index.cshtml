@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Dashboard Overview</h1>
+    <div class="btn-toolbar mb-2 mb-md-0">
+        <a href="/Home/Create" class="btn btn-sm btn-primary shadow-sm">+ Add New Student</a>
+    </div>
+</div>
+
+<div class="alert alert-success shadow-sm" role="alert">
+    <strong>Welcome!, Mabuhay 😊</strong>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm bg-primary text-white">
+            <div class="card-body">
+                <h5 class="card-title">Total Students</h5>
+                <p class="display-6 fw-bold">1,240</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm bg-success text-white">
+            <div class="card-body">
+                <h5 class="card-title">Active Courses</h5>
+                <p class="display-6 fw-bold">12</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 border-0 shadow-sm bg-info text-white">
+            <div class="card-body">
+                <h5 class="card-title">Average Grade</h5>
+                <p class="display-6 fw-bold">88%</p>
+            </div>
+        </div>
+    </div>
+</div>
